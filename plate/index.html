@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#fffffc">
+<title>寶寶餐盤｜一週分格晚餐</title>
+<meta name="description" content="一週幼兒分格晚餐範例。點食材看來源、份量和料理步驟，也可以按通路查看採買清單。">
+<link rel="icon" href="plate.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sources.css">
+<link rel="stylesheet" href="channels.css">
+<link rel="stylesheet" href="family.css">
+<link rel="stylesheet" href="visitor.css">
+</head>
+<body>
+<header><div class="container bar">
+<button id="home" class="brand" data-act="home" aria-label="寶寶餐盤，回到本週"><img src="plate.svg" alt="" width="42" height="42">寶寶餐盤</button>
+<nav aria-label="餐盤功能" id="nav"></nav>
+<div class="utilities"><button data-act="guide" class="guide" id="guide">份量指南</button>
+<a class="manage" href="https://little-plate-week-7m3k.chalky-luck-5728.chatgpt.site/" rel="noreferrer nofollow" aria-label="管理登入，僅限站主">管理登入</a></div>
+</div></header>
+<main class="container">
+<noscript><h1>寶寶餐盤</h1><p>請開啟 JavaScript 查看每週餐盤、食材、備料與採買清單。</p></noscript>
+<div id="heading"></div>
+<div id="workspace"></div>
+</main>
+<footer class="container">
+<a class="backHome" href="../">回 DRLWY 首頁</a>
+<p>這裡提供公開範例。站主登入後的調整只保留在原裝置，不會公開。</p>
+</footer>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<script src="menu.js"></script>
+<script src="family.js"></script>
+<script src="busy.js"></script>
+<script src="weeks.js"></script>
+<script src="sources.js"></script>
+<script src="channels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

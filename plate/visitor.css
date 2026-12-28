@@ -1,0 +1,48 @@
+.brand {color:var(--deep);font-size:1.45rem;letter-spacing:.04em;gap:.45rem;font-family:"Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;font-weight:800}
+.brand img{width:2.4rem;height:auto}
+.utilities,.taskLine,.purchaseItem {display:flex;align-items:center;gap:1rem}
+.utilities a,.backHome{display:inline-flex;align-items:center;min-height:44px}
+.manage{text-decoration:none;white-space:nowrap}
+.topline{justify-content:space-between}
+.weekly .dater{margin:0;border:0;padding:0}
+.taskLine{justify-content:space-between}
+.task p{padding-left:0}
+.taskLine strong {white-space:normal;flex-shrink:0;max-width:50%;text-align:right}
+.buyRow .purchaseItem {justify-content:space-between;gap:.75rem;padding-block:.65rem;flex:1}
+.purchaseItem small{display:block}
+.purchaseItem strong{white-space:nowrap}
+.foodsIndex {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin-bottom:1.25rem;align-items:start}
+.foodsIndex details {background:white;border:1px solid var(--line);border-radius:1rem}
+.foodsIndex summary{cursor:pointer;min-height:48px;padding:.7rem .85rem;font-weight:650;color:var(--deep)}
+.foodsIndex ul{margin:.25rem .75rem 1rem;padding-left:1.65rem}
+.foodsIndex li{padding-block:.2rem}
+footer p {font-size:.9rem;color:var(--muted)}
+:focus-visible{outline:3px solid #a74d18;outline-offset:2px}
+@media(max-width:960px){
+ .brand{font-size:1.2rem}.brand img{width:2.15rem}.utilities{gap:.7rem}.guide{border:0;padding:0;min-height:44px}.guide svg{display:none}
+}
+@media(max-width:760px){
+ .topline:not(.weekly) .dater{width:auto;margin:0}
+ .topline:not(.weekly):has(.dater)+.sub{margin:6px 0 12px;text-align:left;font-size:.9rem}
+ .topline.weekly{row-gap:14px}
+ .foodsIndex{grid-template-columns:1fr;gap:.45rem}
+ .foodsIndex ul{columns:2;column-gap:1.5rem}
+ .foodsIndex li{break-inside:avoid}
+ footer{padding-bottom:1.5rem} footer p{text-align:center}
+ .weekRow .desc{min-width:0}
+}
+@media(max-width:410px){
+ .brand{gap:.3rem;font-size:1.14rem}
+ .utilities{gap:.7rem}
+ .utilities>*{font-size:.875rem}
+ .topline:not(.weekly) .dater{gap:1px}
+ .topline:not(.weekly) .period{font-size:.92rem}
+}
+@media(max-width:355px){
+ .brand img{width:1.7rem}
+ .topline:not(.weekly) h1{font-size:1.35rem}
+ .weekly .period{font-size:.925rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.topline:not(.weekly):has(.dater)+.sub:after{content:none}
+@media(max-width:760px){.utilities .manage{display:inline-flex;min-height:44px;align-items:center}}

@@ -1,0 +1,97 @@
+/* Weekly shopping, organized by store and checkout site. */
+.shoppingDash{align-items:start}
+.shopStart{padding-block:22px 17px}
+.shopStart .innerHead{gap:8px}
+.shopStart .tally{color:var(--green);background:#e6f1df}
+.channelDirectory{margin:16px 0 12px;display:grid;gap:11px}
+.channelDirectory>div,.channelDirectory>div>div{display:flex;align-items:baseline;gap:12px}
+.channelDirectory>div>div{flex-wrap:wrap;gap:7px}
+.channelDirectory b{flex:none;font-size:.92rem;color:#526659}
+.channelDirectory button{gap:7px;border-radius:12px;box-shadow:inset 0 0 0 1px #e1e9df;background:#f7faf4;color:var(--green);min-height:40px;font-size:.95rem;padding:7px 12px;white-space:nowrap}
+.channelDirectory span{display:grid;place-items:center;font-size:.84rem;line-height:1.15;min-width:22px;padding:2px 4px;height:22px;border-radius:8px;background:#e4efdc;color:var(--deep);font-variant-numeric:tabular-nums}
+.channelDirectory button:disabled{cursor:default;color:#758277;background:#fafaf8;box-shadow:inset 0 0 0 1px #edeee9;font-weight:450}
+.channelDirectory button:disabled span{color:#758277;background:#eff0eb}
+.channelDirectory button:enabled:hover{background:#e7f1e4;box-shadow:inset 0 0 0 1px #b4cdb3}
+.shopHint{border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.shopHint button{white-space:nowrap;gap:5px;min-height:36px}
+.shopStart .boxInfo{margin:9px 0 0;padding:10px 12px;align-items:center}
+.channelCard{scroll-margin-top:16px}
+.channelHead,.channelSymbol,.shopCost,.channelCard .shopOffer,.shopOffer a,.shopActions{display:flex;align-items:center}
+.channelHead{gap:13px;padding:19px 26px;background:#fffcf5;border-bottom:1px solid var(--line)}
+.channelCard:has(.market) .channelHead{background:#f5f8f1}
+.channelSymbol{flex:none;justify-content:center;width:43px;height:43px;border-radius:14px}
+.channelSymbol.online{background:#ffe8d2;color:#a34c1a}
+.channelSymbol.market{background:#e0eedc;color:#226346}
+.channelHead h3{font-size:1.2rem;line-height:1.36}
+.channelHead small{display:block;margin-top:1px;font-size:.87rem}
+.channelHead button{margin-left:auto;min-height:40px;flex:none;gap:6px}
+.channelHead button:disabled{opacity:.5;cursor:default;text-decoration:none}
+.channelBody{padding:3px 26px 7px}
+.channelPart+.channelPart{border-top:1px solid var(--line)}
+.channelPart h4{color:var(--green);margin:15px 0 0;font-size:.93rem}
+.channelCard .buyRow{display:block;padding:13px 0 14px}
+.channelCard .buyRow+.buyRow{border-top:1px solid #eef0ea}
+.channelCard .buyRow label{display:grid;gap:4px 12px;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;min-height:29px}
+.channelCard .buyRow label input{top:4px}
+.channelCard .buyRow label small{font-size:.89rem;margin-top:3px}
+.channelCard .buyRow strong{font-size:1rem}
+.channelCard .shopOffer{justify-content:space-between;gap:5px 12px;flex-wrap:wrap;margin:7px 0 0 31px}
+.channelCard .shopOffer a{max-width:100%;gap:5px;font-weight:600;text-align:left;font-size:.92rem;min-height:30px}
+.shopOffer span{color:#53665a;font-size:.865rem;font-variant-numeric:tabular-nums}
+.buyRow:has(:checked) .shopOffer{opacity:.74}
+.channelBudget .sum{margin-top:7px;font-size:1.85rem}
+.channelBudget p,.channelAdvice p{line-height:1.65}
+.shopCost{justify-content:space-between;gap:12px;border-top:1px solid #d4e2d2;padding:10px 0}
+.shopCost:last-child{padding-bottom:0}
+.shopCost strong{color:var(--green);font-variant-numeric:tabular-nums}
+#shopChoices{margin:14px 0 6px}
+#shopChoices label{display:grid;align-items:center;grid-template-columns:1fr minmax(120px,43%);border-top:1px solid var(--line);padding:9px 0;gap:10px;cursor:pointer}
+#shopChoices select{padding-block:8px;background-color:#fcfdf9;min-height:43px}
+#modal:has(#shopChoices){overscroll-behavior:contain}
+#modal:has(#shopChoices) .dialogBody{padding-bottom:0}
+.shopActions{gap:10px;position:sticky;bottom:0;background:#fff;padding:14px 0 max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.shopActions .primary{flex:1}
+@media(max-width:760px){
+ .shoppingDash .feature{gap:15px}
+ .shopStart{padding:17px}
+ .shopStart .tally{font-size:.82rem;padding:4px 9px}
+ .channelDirectory{gap:8px;margin:14px 0 12px}
+ .channelDirectory>div{gap:9px}
+ .channelDirectory>div>div{gap:6px}
+ .channelDirectory button{font-size:.91rem;gap:4px;padding:6px 9px;min-height:40px}
+ .channelDirectory span{font-size:.8rem;padding:2px;min-width:19px;height:20px}
+ .shopHint{font-size:.84rem;line-height:1.55}
+ .channelHead{gap:11px;padding:15px 17px}
+ .channelHead h3{font-size:1.13rem}
+ .channelSymbol{width:39px;height:39px}
+ .channelBody{padding:2px 17px 4px}
+ .channelCard .buyRow label{gap:4px 9px;line-height:1.6}
+ .channelCard .buyRow label span{display:contents}
+ .channelCard .buyRow label small{grid-column:2/-1;grid-row:2;margin:0;font-size:.88rem}
+ .channelCard .buyRow label strong{grid-column:3;grid-row:1}
+ .channelCard .shopOffer{margin:5px 0 0 28px;gap:1px 10px}
+ .channelCard .shopOffer a{min-height:34px}
+ .shopOffer span{font-size:.84rem}
+ .channelCard .buyRow{padding:11px 0}
+ .channelCard .buyRow label{min-height:28px}
+}
+@media(max-width:420px){
+ .shoppingDash .shopStart{padding:15px 14px 12px}
+ .channelDirectory>div{gap:7px}
+ .channelDirectory>div>div{gap:5px}
+ .channelDirectory button{font-size:.88rem;padding:6px 8px}
+ .channelDirectory b{font-size:.87rem}
+ .channelHead button{gap:4px;font-size:.88rem}
+}
+@media(max-width:365px){
+ .channelDirectory>div{display:block}
+ .channelDirectory>div>div{margin-top:4px}
+ .channelHead{gap:8px;padding-inline:13px}
+ .channelHead small{font-size:.79rem}
+ .channelBody{padding-inline:13px}
+ .channelDirectory button{padding:6px 7px}
+}
+@media print{
+ #paper .paperStore{display:grid;grid-template-columns:7.1em 1fr;gap:5pt;align-items:baseline;break-inside:avoid;border-top:1px solid #d1d9d0;padding:3pt 0;font-size:10pt;line-height:1.55}
+ .paperStore span{display:inline-block}
+}

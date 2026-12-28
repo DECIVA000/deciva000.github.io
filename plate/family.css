@@ -1,0 +1,36 @@
+/* Family cooking notes and weekly substitutions */
+.familyNote{background:#f3f7ed;padding:15px 18px;border-radius:15px;margin-top:18px;color:#294f3a}
+.familyNote h3{display:flex;align-items:center;gap:7px;font-size:1rem;margin:0}
+.familyNote p{line-height:1.65;margin:6px 0 0;font-size:.96rem}
+.product .planProduct{margin-top:13px;min-height:44px;align-self:stretch;color:var(--green)}
+.product .productFoot{flex-wrap:wrap;gap:6px}
+.product .productFoot a{white-space:nowrap}
+.product .innerHead{flex-wrap:wrap;gap:5px 9px}
+.product p{line-height:1.65}
+.marketHint{display:flex;align-items:baseline;gap:12px;margin:15px 0 6px;font-size:1rem;color:var(--green)}
+.marketHint b{white-space:nowrap}
+.filters.chips{gap:8px;flex-wrap:wrap}
+.filters button{min-height:40px}
+.pickDays{display:grid;margin-top:14px}
+.pickDays button{border-top:1px solid var(--line);border-radius:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:left;line-height:1.5;gap:14px;padding:13px 0;font-weight:500}
+.pickDays button b{color:var(--green);background:var(--mint);font-size:.91rem;padding:5px 10px;border-radius:10px}
+.pickDays button:disabled{opacity:.67;cursor:default}
+.pickDays button:disabled b{color:#465345;background:#edf0e9}
+.pickDays button:enabled:hover b{background:#cfe9cb}
+.homeSteps h3{font-size:1.05rem}
+.mealSummary span:last-child{font-variant-numeric:tabular-nums}
+.portions .sourceRow strong{white-space:normal;line-height:1.45}
+@media(max-width:760px){
+ .marketHint{align-items:flex-start;gap:9px;line-height:1.6}
+ .filters.chips{gap:7px}
+ .filters.chips button{font-size:.92rem;padding:7px 11px}
+ .familyNote{padding:14px;margin-top:14px}
+ .product .planProduct{margin-top:10px}
+ .pickDays button{gap:9px}
+ .pickDays button b{font-size:.88rem;padding:4px 8px}
+ .mealCard .hero h2{overflow-wrap:anywhere;text-wrap:balance}
+}
+
+.art .plateCaption{position:absolute;bottom:0;right:6%;font-size:.78rem;color:#4f5943;background:#fffdf1eb;padding:3px 9px;border-radius:12px;z-index:1}
+@media(max-width:600px){.art .plateCaption{bottom:-8%;right:8%;font-size:.75rem}}
+.previewRow .previewSide{display:block;font-size:.875rem;color:#546751;margin-top:2px}
