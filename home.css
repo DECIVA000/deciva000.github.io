@@ -33,6 +33,7 @@ details[open] summary::after {content:"−"}
 details .link small {font-size:13px;font-weight:400;color:var(--muted)}
 details p {margin:0 0 8px}
 .copy > .link,.tools,details {margin-top:auto}
+.tools small {display:inline-block;color:var(--muted);font-size:14px;font-weight:400}
 :focus-visible {outline:3px solid #006459;outline-offset:4px}
 a.card:hover,.card:focus-within {border-color:#58816a}
 a:hover .link,a.link:hover,summary:hover {color:#003d35;text-decoration:underline;text-underline-offset:4px}
